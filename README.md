@@ -1,41 +1,41 @@
-<div align="center">
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg" />
-  <img src="./assets/terminal-dark.svg" alt="Ivanna's personnel file — IT major at UCF specializing in systems infrastructure and cybersecurity defense. Full text is in the plain-text version below." width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/observatory-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/observatory-light.svg">
+  <img src="./assets/observatory-dark.svg" alt="Ivanna — Curiosity is my operating system. Software quality, systems, and local AI." width="100%">
 </picture>
 
-<a href="https://www.linkedin.com/in/ivanna-donoso">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin-button-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/linkedin-button-light.svg" />
-  <img src="./assets/linkedin-button-dark.svg" alt="Open comm channel: LinkedIn" />
-</picture>
-</a>
+**Hey, I'm Ivanna (she/her).** I'm an Information Technology student at the University of Central Florida and a Software Quality Engineering intern at Lockheed Martin. I expect to graduate in 2027.
 
-</div>
+I like understanding what happens underneath the interface: how software fails, how systems communicate, how to make technology trustworthy, and what I can build when I run things on my own hardware. I learn by experimenting, breaking things, and documenting what I discover.
 
-<details>
-<summary><b>PLAIN-TEXT VERSION</b></summary>
+[LinkedIn](https://www.linkedin.com/in/ivanna-donoso)
 
-<br/>
+## ✦ The observatory — current builds
 
-**Hi there, I'm Ivanna!** · Pronouns: She/Her
+| Project | What I'm exploring |
+| :--- | :--- |
+| **Engineering Academy** · In development | A lifelong personal learning platform that turns technical resources into structured, adaptive learning. I'm especially interested in grounding lessons in source material and verifying their quality. |
+| **[Aegis Research](https://github.com/IDM411/Aegis-Research)** · Early development | A local-first, privacy-conscious research environment for exploring web information with locally hosted AI. |
+| **Systems & infrastructure lab** · Ongoing | My Nobara Linux daily driver, virtualization with QEMU/KVM, containerized workloads, networking, and experiments with local model inference. |
 
-I'm an IT major at UCF looking to keep developing myself, specializing in **systems infrastructure and cybersecurity defense**. I learn best by diving into the deep end: tinkering with low-level systems, containerizing workloads, and dissecting security logs to understand how everything connects under the hood.
+## ✦ Engineering toolkit
 
-| Category | Stack |
-|---|---|
-| **Systems & Infra** | Ubuntu, Nobara Linux, QEMU/KVM, Docker & Compose, WSL2, Bash |
-| **AI & Local Compute** | Ollama, FastAPI, Python, Local Model Orchestration (Llama, Qwen) |
-| **Security & Analysis** | Splunk (SPL), Wireshark, VirusTotal API, AWS CloudTrail, MITRE ATT&CK |
-| **Dev Environment** | VS Code |
+| Discipline | Tools I work with |
+| :--- | :--- |
+| Software & automation | Python · FastAPI · Bash · Git · SQL |
+| Systems & infrastructure | Linux (Nobara/Fedora, Ubuntu) · Docker & Compose · QEMU/KVM · WSL2 |
+| Local AI | Ollama · Local model orchestration · Llama · Qwen |
+| Security & analysis | Wireshark · Splunk · AWS CloudTrail · VirusTotal API · MITRE ATT&CK |
 
-* **Active Builds:** Tinkering with self-hosted, containerized local LLM workflows via Docker and Ollama, alongside building CLI/automation tools to streamline development environments.
-* **Systems Tinkering:** Migrated my daily driver to a custom Nobara/Fedora setup — sandboxed QEMU/KVM virtualization with bridged networking and PipeWire audio passthrough, tuned around a custom Wayland/KDE Plasma desktop.
-* **Currently Learning:** Advanced network defense & log analysis, and prepping for the **CompTIA Network+**. Also easing into daily-driving Linux (running Nobara for a couple of months now).
-* **Recent Milestone:** CodePath Intermediate Cybersecurity — led an incident response investigation auditing 300+ AWS CloudTrail logs from an exposed S3 bucket, correlating reconnaissance patterns in Splunk, mapping to MITRE ATT&CK, and triaging threats via AWS IR playbooks.
-* **When I'm AFK:** If I'm not deep down an OS troubleshooting rabbit hole, I'm probably analyzing narrative branching in *Life is Strange* or perfecting parry frames in *Clair Obscur: Expedition 33*.
+## ✦ Field notes
 
-</details>
+- **Software quality:** Growing my skills in testing, verification, and engineering processes through my internship and personal projects.
+- **Networking:** Strengthening my fundamentals toward CompTIA Network+ and exploring the path to DevSecOps.
+- **Cybersecurity milestone:** CodePath Intermediate Cybersecurity — investigated an exposed S3 bucket by analyzing 300+ AWS CloudTrail logs, correlating reconnaissance in Splunk, and mapping behavior to MITRE ATT&CK.
+- **Linux:** Running Nobara as my desktop daily driver and working through the challenges that come with customizing a real system.
+
+## ✦ Off the clock
+
+When I'm not troubleshooting an operating system or experimenting with local AI, I'm probably exploring the universe in Mass Effect or Warframe, analyzing branching narratives in Life is Strange, or missing a parry in Clair Obscur: Expedition 33.
+
+> Always a student. Always building.
