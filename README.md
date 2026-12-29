@@ -1,3 +1,19 @@
+# Field Archive — interactive design prototype
+
+The next iteration of IDM411 is a standalone original game-inspired archive interface. It lives in [interactive/index.html](./interactive/index.html), with embedded artwork in [interactive/artwork.css](./interactive/artwork.css). To test locally, download both files into the same directory and open index.html in a browser. No build step, dependencies, third-party assets or server required. GitHub's file viewer displays HTML source, not an interactive page.
+
+## Prototype features
+
+- Dossier, missions, loadout, progression and milestone archive; all tabs and entries selectable.
+- Arrow-key navigation, optional original procedural UI sound effects, and reduced-motion support.
+- Actual reading/discovery progress (17 archive entries), retained locally when storage is supported. No invented technical skill ratings.
+- Selectable learning-path nodes, real repository and LinkedIn links, and responsive layout.
+- Original generated workshop art; the character is fictional, not a portrait of Ivanna.
+
+This is an owner-review prototype. GitHub Pages is not enabled and the live profile on main is unchanged. After approval, the single-page app can be deployed to Pages and the README designed as its entrance.
+
+---
+
 # Profile design workshop
 
 Three GitHub-native prototypes for the next iteration of IDM411. Open one to test its real navigation and expandable sections. These are design options, not the final profile.
