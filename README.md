@@ -1,41 +1,27 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/observatory-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/observatory-light.svg">
-  <img src="./assets/observatory-dark.svg" alt="Ivanna — Curiosity is my operating system. Software quality, systems, and local AI." width="100%">
-</picture>
+# Profile design workshop
 
-**Hey, I'm Ivanna (she/her).** I'm an Information Technology student at the University of Central Florida and a Software Quality Engineering intern at Lockheed Martin. I expect to graduate in 2027.
+Three GitHub-native prototypes for the next iteration of IDM411. Open one to test its real navigation and expandable sections. These are design options, not the final profile.
 
-I like understanding what happens underneath the interface: how software fails, how systems communicate, how to make technology trustworthy, and what I can build when I run things on my own hardware. I learn by experimenting, breaking things, and documenting what I discover.
+## 1. IDM Shell
 
-[LinkedIn](https://www.linkedin.com/in/ivanna-donoso)
+[![Compact terminal interface with workspace details](./design-previews/shell.svg)](./design-previews/shell.md)
 
-## ✦ The observatory — current builds
+[Open the shell prototype](./design-previews/shell.md) — closest to the original aesthetic: terminal commands, a compact personnel record and expandable directories.
 
-| Project | What I'm exploring |
-| :--- | :--- |
-| **Engineering Academy** · In development | A lifelong personal learning platform that turns technical resources into structured, adaptive learning. I'm especially interested in grounding lessons in source material and verifying their quality. |
-| **[Aegis Research](https://github.com/IDM411/Aegis-Research)** · Early development | A local-first, privacy-conscious research environment for exploring web information with locally hosted AI. |
-| **Systems & infrastructure lab** · Ongoing | My Nobara Linux daily driver, virtualization with QEMU/KVM, containerized workloads, networking, and experiments with local model inference. |
+## 2. Engineering loadout
 
-## ✦ Engineering toolkit
+[![Original character loadout with four engineering disciplines](./design-previews/loadout.svg)](./design-previews/loadout.md)
 
-| Discipline | Tools I work with |
-| :--- | :--- |
-| Software & automation | Python · FastAPI · Bash · Git · SQL |
-| Systems & infrastructure | Linux (Nobara/Fedora, Ubuntu) · Docker & Compose · QEMU/KVM · WSL2 |
-| Local AI | Ollama · Local model orchestration · Llama · Qwen |
-| Security & analysis | Wireshark · Splunk · AWS CloudTrail · VirusTotal API · MITRE ATT&CK |
+[Open the loadout prototype](./design-previews/loadout.md) — RPG-style profile, equipment categories, meaningful learning objectives, and achievements without fictional XP or scores.
 
-## ✦ Field notes
+## 3. Research mission map
 
-- **Software quality:** Growing my skills in testing, verification, and engineering processes through my internship and personal projects.
-- **Networking:** Strengthening my fundamentals toward CompTIA Network+ and exploring the path to DevSecOps.
-- **Cybersecurity milestone:** CodePath Intermediate Cybersecurity — investigated an exposed S3 bucket by analyzing 300+ AWS CloudTrail logs, correlating reconnaissance in Splunk, and mapping behavior to MITRE ATT&CK.
-- **Linux:** Running Nobara as my desktop daily driver and working through the challenges that come with customizing a real system.
+[![Research map showing three active projects](./design-previews/mission-map.svg)](./design-previews/mission-map.md)
 
-## ✦ Off the clock
+[Open the mission map prototype](./design-previews/mission-map.md) — project exploration and expandable mission dossiers; the diagram itself is static.
 
-When I'm not troubleshooting an operating system or experimenting with local AI, I'm probably exploring the universe in Mass Effect or Warframe, analyzing branching narratives in Life is Strange, or missing a parry in Clair Obscur: Expedition 33.
+---
 
-> Always a student. Always building.
+**Design decision:** Keep purple, meaningful commands and personal references from the original. Remove the generic hero, avoid large decorative slogans, and make each interaction reveal useful content. GitHub supports links and native disclosure sections; a richer interactive skill tree would need a separate web application.
+
+These concepts use actual project states and learning objectives. No fictional skill points or game assets. The original profile on `main` remains untouched. Select a direction before finalizing.
