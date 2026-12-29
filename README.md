@@ -1,41 +1,43 @@
-<div align="center">
+# Field Archive — interactive design prototype
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg" />
-  <img src="./assets/terminal-dark.svg" alt="Ivanna's personnel file — IT major at UCF specializing in systems infrastructure and cybersecurity defense. Full text is in the plain-text version below." width="100%" />
-</picture>
+The next iteration of IDM411 is a standalone original game-inspired archive interface. It lives in [interactive/index.html](./interactive/index.html), with embedded artwork in [interactive/artwork.css](./interactive/artwork.css). To test locally, download both files into the same directory and open index.html in a browser. No build step, dependencies, third-party assets or server required. GitHub's file viewer displays HTML source, not an interactive page.
 
-<a href="https://www.linkedin.com/in/ivanna-donoso">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin-button-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/linkedin-button-light.svg" />
-  <img src="./assets/linkedin-button-dark.svg" alt="Open comm channel: LinkedIn" />
-</picture>
-</a>
+## Prototype features
 
-</div>
+- Dossier, missions, loadout, progression and milestone archive; all tabs and entries selectable.
+- Arrow-key navigation, optional original procedural UI sound effects, and reduced-motion support.
+- Actual reading/discovery progress (17 archive entries), retained locally when storage is supported. No invented technical skill ratings.
+- Selectable learning-path nodes, real repository and LinkedIn links, and responsive layout.
+- Original generated workshop art; the character is fictional, not a portrait of Ivanna.
 
-<details>
-<summary><b>PLAIN-TEXT VERSION</b></summary>
+This is an owner-review prototype. GitHub Pages is not enabled and the live profile on main is unchanged. After approval, the single-page app can be deployed to Pages and the README designed as its entrance.
 
-<br/>
+---
 
-**Hi there, I'm Ivanna!** · Pronouns: She/Her
+# Profile design workshop
 
-I'm an IT major at UCF looking to keep developing myself, specializing in **systems infrastructure and cybersecurity defense**. I learn best by diving into the deep end: tinkering with low-level systems, containerizing workloads, and dissecting security logs to understand how everything connects under the hood.
+Three GitHub-native prototypes for the next iteration of IDM411. Open one to test its real navigation and expandable sections. These are design options, not the final profile.
 
-| Category | Stack |
-|---|---|
-| **Systems & Infra** | Ubuntu, Nobara Linux, QEMU/KVM, Docker & Compose, WSL2, Bash |
-| **AI & Local Compute** | Ollama, FastAPI, Python, Local Model Orchestration (Llama, Qwen) |
-| **Security & Analysis** | Splunk (SPL), Wireshark, VirusTotal API, AWS CloudTrail, MITRE ATT&CK |
-| **Dev Environment** | VS Code |
+## 1. IDM Shell
 
-* **Active Builds:** Tinkering with self-hosted, containerized local LLM workflows via Docker and Ollama, alongside building CLI/automation tools to streamline development environments.
-* **Systems Tinkering:** Migrated my daily driver to a custom Nobara/Fedora setup — sandboxed QEMU/KVM virtualization with bridged networking and PipeWire audio passthrough, tuned around a custom Wayland/KDE Plasma desktop.
-* **Currently Learning:** Advanced network defense & log analysis, and prepping for the **CompTIA Network+**. Also easing into daily-driving Linux (running Nobara for a couple of months now).
-* **Recent Milestone:** CodePath Intermediate Cybersecurity — led an incident response investigation auditing 300+ AWS CloudTrail logs from an exposed S3 bucket, correlating reconnaissance patterns in Splunk, mapping to MITRE ATT&CK, and triaging threats via AWS IR playbooks.
-* **When I'm AFK:** If I'm not deep down an OS troubleshooting rabbit hole, I'm probably analyzing narrative branching in *Life is Strange* or perfecting parry frames in *Clair Obscur: Expedition 33*.
+[![Compact terminal interface with workspace details](./design-previews/shell.svg)](./design-previews/shell.md)
 
-</details>
+[Open the shell prototype](./design-previews/shell.md) — closest to the original aesthetic: terminal commands, a compact personnel record and expandable directories.
+
+## 2. Engineering loadout
+
+[![Original character loadout with four engineering disciplines](./design-previews/loadout.svg)](./design-previews/loadout.md)
+
+[Open the loadout prototype](./design-previews/loadout.md) — RPG-style profile, equipment categories, meaningful learning objectives, and achievements without fictional XP or scores.
+
+## 3. Research mission map
+
+[![Research map showing three active projects](./design-previews/mission-map.svg)](./design-previews/mission-map.md)
+
+[Open the mission map prototype](./design-previews/mission-map.md) — project exploration and expandable mission dossiers; the diagram itself is static.
+
+---
+
+**Design decision:** Keep purple, meaningful commands and personal references from the original. Remove the generic hero, avoid large decorative slogans, and make each interaction reveal useful content. GitHub supports links and native disclosure sections; a richer interactive skill tree would need a separate web application.
+
+These concepts use actual project states and learning objectives. No fictional skill points or game assets. The original profile on `main` remains untouched. Select a direction before finalizing.
